@@ -1,0 +1,4 @@
+﻿# TA04 · Grup G6 · Llenguatges de Marques (ITB)
+# El projecte utilitza exclusivament la llibreria estàndard de Python (csv, xml, json, re, pathlib, collections)
+# No requereix llibreries de tercers per garantir portabilitat i execució nativa.
+# Requisit: Python >= 3.9

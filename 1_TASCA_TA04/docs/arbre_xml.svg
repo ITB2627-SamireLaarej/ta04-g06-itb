@@ -1,0 +1,281 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 880" width="100%" height="100%" style="background:#090d16; font-family:'Plus Jakarta Sans', Segoe UI, sans-serif;">
+  <defs>
+    <linearGradient id="gradRoot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="gradNode" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="gradSub" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Title & Header -->
+  <text x="690" y="45" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="800" letter-spacing="-0.02em">DIAGRAMA DE L'ARBRE XML (TA04 · Mòdul 0373)</text>
+  <text x="690" y="72" text-anchor="middle" fill="#94a3b8" font-size="14">Estructura jeràrquica del document: incidencies.xml · Grup G6 (ITB)</text>
+
+  <!-- CONNECTION LINES -->
+  <!-- Root to Incidencia -->
+  <path d="M 690 145 L 690 190" stroke="#38bdf8" stroke-width="3" fill="none" opacity="0.8"/>
+
+  <!-- Incidencia (690, 245) to Level 2 (8 main branches) -->
+  <!-- Target X centers: 90, 255, 450, 610, 750, 890, 1040, 1220 -->
+  <path d="M 690 250 L 690 280 L 95 280 L 95 320" stroke="#94a3b8" stroke-width="2" fill="none" stroke-dasharray="4,4"/>
+  <path d="M 690 280 L 255 280 L 255 320" stroke="#2dd4bf" stroke-width="2.5" fill="none"/>
+  <path d="M 690 280 L 450 280 L 450 320" stroke="#2dd4bf" stroke-width="2.5" fill="none"/>
+  <path d="M 690 280 L 610 280 L 610 320" stroke="#94a3b8" stroke-width="2" fill="none" stroke-dasharray="4,4"/>
+  <path d="M 690 280 L 750 280 L 750 320" stroke="#94a3b8" stroke-width="2" fill="none" stroke-dasharray="4,4"/>
+  <path d="M 690 280 L 890 280 L 890 320" stroke="#94a3b8" stroke-width="2" fill="none" stroke-dasharray="4,4"/>
+  <path d="M 690 280 L 1040 280 L 1040 320" stroke="#94a3b8" stroke-width="2" fill="none" stroke-dasharray="4,4"/>
+  <path d="M 690 280 L 1220 280 L 1220 320" stroke="#94a3b8" stroke-width="2" fill="none" stroke-dasharray="4,4"/>
+
+  <!-- Informador (255) to sub-nodes (185, 255, 325) -->
+  <path d="M 255 375 L 255 410 L 185 410 L 185 450" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+  <path d="M 255 410 L 255 450" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+  <path d="M 255 410 L 325 410 L 325 450" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+
+  <!-- Equip (450) to sub-nodes (395, 465, 535) -->
+  <path d="M 450 380 L 450 410 L 395 410 L 395 450" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+  <path d="M 450 410 L 465 410 L 465 450" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+  <path d="M 450 410 L 535 410 L 535 450" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+
+  <!-- Connecting lines directly into each leaf card -->
+  <!-- Direct L2 elements -->
+  <path d="M 95 370 L 95 620" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+  <path d="M 610 370 L 610 620" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+  <path d="M 750 370 L 750 620" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+  <path d="M 890 370 L 890 620" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+  <path d="M 1040 370 L 1040 620" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+  <path d="M 1220 370 L 1220 620" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+
+  <!-- Sub elements -->
+  <path d="M 185 490 L 185 620" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+  <path d="M 255 490 L 255 620" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+  <path d="M 325 490 L 325 620" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+  <path d="M 395 490 L 395 620" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+  <path d="M 465 490 L 465 620" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+  <path d="M 535 490 L 535 620" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+
+  <!-- ================= NODES ================= -->
+
+  <!-- ROOT NODE: incidencies -->
+  <g transform="translate(540, 95)" filter="url(#glow)">
+    <rect width="300" height="52" rx="12" fill="url(#gradRoot)" stroke="#60a5fa" stroke-width="2"/>
+    <text x="150" y="24" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">&lt;incidencies&gt; (Arrel)</text>
+    <text x="150" y="42" text-anchor="middle" fill="#e0f2fe" font-size="11" font-family="'JetBrains Mono', monospace">@origen="incidencies.csv" @total="4002"</text>
+  </g>
+
+  <!-- LEVEL 1: incidencia -->
+  <g transform="translate(560, 195)">
+    <rect width="260" height="55" rx="12" fill="url(#gradNode)" stroke="#c084fc" stroke-width="2"/>
+    <text x="130" y="25" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">&lt;incidencia&gt; [1..N]</text>
+    <text x="130" y="44" text-anchor="middle" fill="#f3e8ff" font-size="11" font-family="'JetBrains Mono', monospace">@id = "INC-00001"</text>
+  </g>
+
+  <!-- LEVEL 2: Direct child tags & container tags -->
+  
+  <!-- data_registre -->
+  <g transform="translate(35, 320)">
+    <rect width="120" height="48" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="60" y="28" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="600">&lt;data_registre&gt;</text>
+  </g>
+
+  <!-- informador (Container) -->
+  <g transform="translate(190, 320)">
+    <rect width="130" height="52" rx="10" fill="url(#gradSub)" stroke="#5eead4" stroke-width="2"/>
+    <text x="65" y="30" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">&lt;informador&gt;</text>
+  </g>
+
+  <!-- equip (Container + Attribute) -->
+  <g transform="translate(365, 320)">
+    <rect width="170" height="56" rx="10" fill="url(#gradSub)" stroke="#5eead4" stroke-width="2"/>
+    <text x="85" y="25" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">&lt;equip&gt;</text>
+    <text x="85" y="45" text-anchor="middle" fill="#ccfbf1" font-size="10.5" font-family="'JetBrains Mono', monospace">@codi = "PRO-312"</text>
+  </g>
+
+  <!-- descripcio -->
+  <g transform="translate(555, 320)">
+    <rect width="110" height="48" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="55" y="28" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="600">&lt;descripcio&gt;</text>
+  </g>
+
+  <!-- prioritat -->
+  <g transform="translate(695, 320)">
+    <rect width="110" height="48" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="55" y="28" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="600">&lt;prioritat&gt;</text>
+  </g>
+
+  <!-- data_inici -->
+  <g transform="translate(835, 320)">
+    <rect width="110" height="48" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="55" y="28" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="600">&lt;data_inici&gt;</text>
+  </g>
+
+  <!-- operatiu -->
+  <g transform="translate(980, 320)">
+    <rect width="120" height="48" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="60" y="28" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="600">&lt;operatiu&gt;</text>
+  </g>
+
+  <!-- grau_afectacio -->
+  <g transform="translate(1145, 320)">
+    <rect width="150" height="48" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="75" y="28" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="600">&lt;grau_afectacio&gt;</text>
+  </g>
+
+  <!-- ================= SUB-ELEMENTS (LEVEL 3) ================= -->
+  <!-- informador/nom -->
+  <g transform="translate(155, 450)">
+    <rect width="60" height="38" rx="6" fill="#0f172a" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="30" y="23" text-anchor="middle" fill="#99f6e4" font-size="11" font-weight="600">&lt;nom&gt;</text>
+  </g>
+
+  <!-- informador/email -->
+  <g transform="translate(225, 450)">
+    <rect width="60" height="38" rx="6" fill="#0f172a" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="30" y="23" text-anchor="middle" fill="#99f6e4" font-size="11" font-weight="600">&lt;email&gt;</text>
+  </g>
+
+  <!-- informador/departament -->
+  <g transform="translate(295, 450)">
+    <rect width="60" height="38" rx="6" fill="#0f172a" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="30" y="20" text-anchor="middle" fill="#99f6e4" font-size="9" font-weight="600">&lt;departam.&gt;</text>
+  </g>
+
+  <!-- equip/tipus -->
+  <g transform="translate(370, 450)">
+    <rect width="50" height="38" rx="6" fill="#0f172a" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="25" y="23" text-anchor="middle" fill="#99f6e4" font-size="10" font-weight="600">&lt;tipus&gt;</text>
+  </g>
+
+  <!-- equip/categoria -->
+  <g transform="translate(430, 450)">
+    <rect width="70" height="38" rx="6" fill="#0f172a" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="35" y="23" text-anchor="middle" fill="#99f6e4" font-size="10" font-weight="600">&lt;categoria&gt;</text>
+  </g>
+
+  <!-- equip/ubicacio -->
+  <g transform="translate(510, 450)">
+    <rect width="65" height="38" rx="6" fill="#0f172a" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="32" y="23" text-anchor="middle" fill="#99f6e4" font-size="10" font-weight="600">&lt;ubicacio&gt;</text>
+  </g>
+
+  <!-- ================= INDIVIDUAL VALUE BADGES (LEVEL 4 - LEAF NODES) ================= -->
+  <!-- Container background for example values -->
+  <rect x="20" y="580" width="1340" height="180" rx="16" fill="rgba(15, 23, 42, 0.8)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="40" y="605" fill="#38bdf8" font-size="12" font-weight="700" text-transform="uppercase" letter-spacing="0.05em">📄 Valors reals d'exemple (#PCDATA - Fulles de l'arbre):</text>
+
+  <!-- Row of distinct, perfectly aligned cards -->
+  
+  <!-- 1. data_registre (center: 95) -->
+  <g transform="translate(40, 620)">
+    <rect width="110" height="60" rx="8" fill="#090d16" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1"/>
+    <text x="55" y="22" text-anchor="middle" fill="#94a3b8" font-size="9.5">&lt;data_registre&gt;</text>
+    <text x="55" y="44" text-anchor="middle" fill="#f8fafc" font-size="10" font-family="'JetBrains Mono', monospace">"11/5/2026"</text>
+  </g>
+
+  <!-- 2. informador/nom (center: 185) -->
+  <g transform="translate(155, 620)">
+    <rect width="60" height="60" rx="8" fill="#090d16" stroke="rgba(45, 212, 191, 0.3)" stroke-width="1"/>
+    <text x="30" y="22" text-anchor="middle" fill="#94a3b8" font-size="9">&lt;nom&gt;</text>
+    <text x="30" y="44" text-anchor="middle" fill="#f8fafc" font-size="9.5" font-family="'JetBrains Mono', monospace">"Kevin"</text>
+  </g>
+
+  <!-- 3. informador/email (center: 255) -->
+  <g transform="translate(220, 620)">
+    <rect width="70" height="60" rx="8" fill="#090d16" stroke="rgba(45, 212, 191, 0.3)" stroke-width="1"/>
+    <text x="35" y="22" text-anchor="middle" fill="#94a3b8" font-size="9">&lt;email&gt;</text>
+    <text x="35" y="44" text-anchor="middle" fill="#f8fafc" font-size="9" font-family="'JetBrains Mono', monospace">"@itb.cat"</text>
+  </g>
+
+  <!-- 4. informador/departament (center: 325) -->
+  <g transform="translate(295, 620)">
+    <rect width="65" height="60" rx="8" fill="#090d16" stroke="rgba(45, 212, 191, 0.3)" stroke-width="1"/>
+    <text x="32" y="22" text-anchor="middle" fill="#94a3b8" font-size="8.5">&lt;departam&gt;</text>
+    <text x="32" y="44" text-anchor="middle" fill="#f8fafc" font-size="9.5" font-family="'JetBrains Mono', monospace">"Docència"</text>
+  </g>
+
+  <!-- 5. equip/tipus (center: 395) -->
+  <g transform="translate(365, 620)">
+    <rect width="65" height="60" rx="8" fill="#090d16" stroke="rgba(45, 212, 191, 0.3)" stroke-width="1"/>
+    <text x="32" y="22" text-anchor="middle" fill="#94a3b8" font-size="9">&lt;tipus&gt;</text>
+    <text x="32" y="44" text-anchor="middle" fill="#f8fafc" font-size="9" font-family="'JetBrains Mono', monospace">"Ordinador"</text>
+  </g>
+
+  <!-- 6. equip/categoria (center: 465) -->
+  <g transform="translate(435, 620)">
+    <rect width="65" height="60" rx="8" fill="#090d16" stroke="rgba(45, 212, 191, 0.3)" stroke-width="1"/>
+    <text x="32" y="22" text-anchor="middle" fill="#94a3b8" font-size="9">&lt;categoria&gt;</text>
+    <text x="32" y="44" text-anchor="middle" fill="#f8fafc" font-size="9" font-family="'JetBrains Mono', monospace">"Hardware"</text>
+  </g>
+
+  <!-- 7. equip/ubicacio (center: 535) -->
+  <g transform="translate(505, 620)">
+    <rect width="65" height="60" rx="8" fill="#090d16" stroke="rgba(45, 212, 191, 0.3)" stroke-width="1"/>
+    <text x="32" y="22" text-anchor="middle" fill="#94a3b8" font-size="9">&lt;ubicacio&gt;</text>
+    <text x="32" y="44" text-anchor="middle" fill="#f8fafc" font-size="9" font-family="'JetBrains Mono', monospace">"Aula 305"</text>
+  </g>
+
+  <!-- 8. descripcio (center: 610) -->
+  <g transform="translate(575, 620)">
+    <rect width="130" height="60" rx="8" fill="#090d16" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1"/>
+    <text x="65" y="22" text-anchor="middle" fill="#94a3b8" font-size="9">&lt;descripcio&gt;</text>
+    <text x="65" y="44" text-anchor="middle" fill="#f8fafc" font-size="9.5" font-family="'JetBrains Mono', monospace">"No va VirtualBox"</text>
+  </g>
+
+  <!-- 9. prioritat (center: 750) -->
+  <g transform="translate(710, 620)">
+    <rect width="80" height="60" rx="8" fill="#090d16" stroke="rgba(251, 113, 133, 0.4)" stroke-width="1"/>
+    <text x="40" y="22" text-anchor="middle" fill="#94a3b8" font-size="9">&lt;prioritat&gt;</text>
+    <text x="40" y="44" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="700" font-family="'JetBrains Mono', monospace">"Crítica"</text>
+  </g>
+
+  <!-- 10. data_inici (center: 890) -->
+  <g transform="translate(795, 620)">
+    <rect width="110" height="60" rx="8" fill="#090d16" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1"/>
+    <text x="55" y="22" text-anchor="middle" fill="#94a3b8" font-size="9">&lt;data_inici&gt;</text>
+    <text x="55" y="44" text-anchor="middle" fill="#f8fafc" font-size="10" font-family="'JetBrains Mono', monospace">"11/4/2026"</text>
+  </g>
+
+  <!-- 11. operatiu (center: 1040) -->
+  <g transform="translate(915, 620)">
+    <rect width="145" height="60" rx="8" fill="#090d16" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1"/>
+    <text x="72" y="22" text-anchor="middle" fill="#94a3b8" font-size="9">&lt;operatiu&gt;</text>
+    <text x="72" y="44" text-anchor="middle" fill="#f8fafc" font-size="9.5" font-family="'JetBrains Mono', monospace">"Sí, dificultats"</text>
+  </g>
+
+  <!-- 12. grau_afectacio (center: 1220) -->
+  <g transform="translate(1065, 620)">
+    <rect width="100" height="60" rx="8" fill="#090d16" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1"/>
+    <text x="50" y="22" text-anchor="middle" fill="#94a3b8" font-size="9">&lt;grau_afectacio&gt;</text>
+    <text x="50" y="44" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="700" font-family="'JetBrains Mono', monospace">"4 / 5"</text>
+  </g>
+
+  
+
+  <!-- Legend Box -->
+  <g transform="translate(40, 805)" font-size="11" fill="#cbd5e1">
+    <rect x="0" y="0" width="14" height="14" rx="3" fill="#2563eb"/>
+    <text x="20" y="11">Element Arrel (&lt;incidencies&gt;)</text>
+
+    <rect x="220" y="0" width="14" height="14" rx="3" fill="#7c3aed"/>
+    <text x="240" y="11">Entitat Principal (&lt;incidencia&gt;)</text>
+
+    <rect x="440" y="0" width="14" height="14" rx="3" fill="#0f766e"/>
+    <text x="460" y="11">Contenidor Agrupat (&lt;informador&gt;, &lt;equip&gt;)</text>
+
+    <rect x="740" y="0" width="14" height="14" rx="3" fill="#1e293b" stroke="#38bdf8"/>
+    <text x="760" y="11">Element Text (&lt;tag&gt;)</text>
+
+    <circle cx="945" cy="7" r="5" fill="#fcd34d"/>
+    <text x="957" y="11">@atribut (Metadada: id, codi)</text>
+  </g>
+</svg>

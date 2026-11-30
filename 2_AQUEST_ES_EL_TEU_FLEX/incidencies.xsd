@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- RA4 · Validació amb XSD: contracte formal de incidencies.xml -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <!-- Data/hora tipus 5/11/2026 20:45:38. Només anys 2020-2039: rebutja el 2064 -->
+  <xs:simpleType name="tDataHora">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="\d{1,2}/\d{1,2}/20[23]\d \d{1,2}:\d{2}:\d{2}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tEmail">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[\w.+\-]+@[\w\-]+\.[\w.]+"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tCodiEquip">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[A-Z]{3}-\d{3}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tIdIncidencia">
+    <xs:restriction base="xs:ID">
+      <xs:pattern value="INC-\d{5}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tPrioritat">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Baixa"/>
+      <xs:enumeration value="Mitjana"/>
+      <xs:enumeration value="Alta"/>
+      <xs:enumeration value="Crítica"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tOperatiu">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Sí, amb normalitat"/>
+      <xs:enumeration value="Sí, però amb dificultats"/>
+      <xs:enumeration value="No, està inutilitzat"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tText">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tAfectacio">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1"/>
+      <xs:maxInclusive value="5"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="incidencies">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="incidencia" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="data_registre" type="tDataHora"/>
+              <xs:element name="informador">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="nom" type="tText"/>
+                    <xs:element name="email" type="tEmail"/>
+                    <xs:element name="departament" type="tText"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="equip">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="tipus" type="tText"/>
+                    <xs:element name="categoria" type="tText"/>
+                    <xs:element name="ubicacio" type="tText"/>
+                  </xs:sequence>
+                  <xs:attribute name="codi" type="tCodiEquip" use="required"/>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="descripcio" type="tText"/>
+              <xs:element name="prioritat" type="tPrioritat"/>
+              <xs:element name="data_inici" type="tDataHora"/>
+              <xs:element name="operatiu" type="tOperatiu"/>
+              <xs:element name="grau_afectacio" type="tAfectacio"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="tIdIncidencia" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="origen" type="xs:string"/>
+      <xs:attribute name="total" type="xs:positiveInteger"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

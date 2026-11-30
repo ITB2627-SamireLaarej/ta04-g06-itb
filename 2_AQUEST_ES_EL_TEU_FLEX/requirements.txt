@@ -1,0 +1,2 @@
+# Programes necessaris per a la carpeta FLEX (la tasca TA04 no necessita res, només Python 3.9+)
+lxml
