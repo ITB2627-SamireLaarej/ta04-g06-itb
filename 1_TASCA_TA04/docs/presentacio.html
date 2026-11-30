@@ -651,6 +651,7 @@ document.getElementById('btnNext').addEventListener('click', () => updateSlide(c
 document.getElementById('btnPrev').addEventListener('click', () => updateSlide(current - 1));
 
 document.addEventListener('keydown', (e) => {
+  if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return;
   if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') updateSlide(current + 1);
   if (e.key === 'ArrowLeft' || e.key === 'PageUp') updateSlide(current - 1);
 });
